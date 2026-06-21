@@ -1,0 +1,11 @@
+SYSTEM = WAVE
+ENCUT = 600
+ADDGRID = True
+EDIFF = 1E-8
+PREC = Accurate
+NSW = 0
+LWAVE = .True.
+LCHARG = .True.
+IBRION = -1
+NPAR =8
+

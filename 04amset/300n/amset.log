@@ -1,0 +1,489 @@
+
+  
+         /$$$$$$  /$$      /$$  /$$$$$$  /$$$$$$$$ /$$$$$$$$
+        /$$__  $$| $$$    /$$$ /$$__  $$| $$_____/|__  $$__/
+       | $$  \ $$| $$$$  /$$$$| $$  \__/| $$         | $$
+       | $$$$$$$$| $$ $$/$$ $$|  $$$$$$ | $$$$$      | $$
+       | $$__  $$| $$  $$$| $$ \____  $$| $$__/      | $$
+       | $$  | $$| $$\  $ | $$ /$$  \ $$| $$         | $$
+       | $$  | $$| $$ \/  | $$|  $$$$$$/| $$$$$$$$   | $$
+       |__/  |__/|__/     |__/ \______/ |________/   |__/
+  
+                                                    v0.4.18
+  
+      Ganose, A. M., Park, J., Faghaninia, A., Woods-Robinson,
+      R., Persson, K. A., Jain, A. Efficient calculation of
+      carrier scattering rates from first principles.
+      Nat. Commun. 12, 2222 (2021)
+  
+  
+  amset starting on 18 Aug 2023 at 11:42
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ SETTINGS ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Run parameters:
+    - scattering_type: auto
+    - doping: [-1.00000000e+21 -7.88046282e+20 -6.21016942e+20 -4.89390092e+20
+ -3.85662042e+20 -3.03919538e+20 -2.39502662e+20 -1.88739182e+20
+ -1.48735211e+20 -1.17210230e+20 -9.23670857e+19 -7.27895384e+19
+ -5.73615251e+19 -4.52035366e+19 -3.56224789e+19 -2.80721620e+19
+ -2.21221629e+19 -1.74332882e+19 -1.37382380e+19 -1.08263673e+19
+ -8.53167852e+18 -6.72335754e+18 -5.29831691e+18 -4.17531894e+18
+ -3.29034456e+18 -2.59294380e+18 -2.04335972e+18 -1.61026203e+18
+ -1.26896100e+18 -1.00000000e+18]
+    - temperatures: [300]
+    - bandgap: 1.18
+    - soc: False
+    - zero_weighted_kpoints: prefer
+    - interpolation_factor: 50
+    - wavefunction_coefficients: wavefunction.h5
+    - use_projections: False
+    - unity_overlap: False
+    - free_carrier_screening: False
+    - high_frequency_dielectric: 
+        [[  9.76   0.00   0.00]
+         [  0.00   9.76   0.00]
+         [  0.00   0.00   9.76]]
+    - static_dielectric: 
+        [[ 51.53   0.00   0.00]
+         [  0.00  51.53   0.00]
+         [  0.00   0.00  51.53]]
+    - elastic_constant: 
+        [[ 125.8   18.6   18.6    0.0   -0.0    0.0]
+         [  18.6  125.8   18.6   -0.0   -0.0    0.0]
+         [  18.6   18.6  125.8   -0.0   -0.0   -0.0]
+         [   0.0   -0.0   -0.0   36.7    0.0    0.0]
+         [  -0.0   -0.0   -0.0    0.0   36.7    0.0]
+         [   0.0    0.0   -0.0    0.0    0.0   36.7]]
+    - deformation_potential: deformation.h5
+    - defect_charge: 1
+    - compensation_factor: 2
+    - pop_frequency: 5.03
+    - energy_cutoff: 1.5
+    - fd_tol: 0.05
+    - dos_estep: 0.01
+    - symprec: 0.01
+    - nworkers: -1
+    - cache_wavefunction: True
+    - calculate_mobility: True
+    - separate_mobility: True
+    - mobility_rates_only: False
+    - file_format: txt
+    - write_input: False
+    - write_mesh: True
+    - print_log: True
+    - write_log: True
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ STRUCTURE ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Structure information:
+    - formula: Sr3AsN
+    - # sites: 5
+    - space group: Pm3-m
+
+  Lattice:
+    - a, b, c [angstrom]: 5.05, 5.05, 5.05
+    - a, b, y [deg]: 90, 90, 90
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~ BAND STRUCTURE ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Input band structure information:
+    - # bands: 24
+    - # k-points: 286
+    - Fermi level: 3.196 eV
+    - spin polarized: False
+    - metallic: False
+
+  Band gap:
+    - direct band gap: 0.381 eV
+    - direct k-point: [0.00, 0.00, 0.00]
+
+  Valence band maximum:
+    - energy: 3.194 eV
+    - k-point: [0.00, 0.00, 0.00]
+    - band indices: 18, 19, 20
+
+  Conduction band minimum:
+    - energy: 3.575 eV
+    - k-point: [0.00, 0.00, 0.00]
+    - band indices: 21, 22
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~ INTERPOLATION ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Getting band interpolation coefficients
+    - time: 20.4266 s
+
+  Interpolation parameters:
+    - k-point mesh: 109x109x109
+    - energy cutoff: 1.5 eV
+
+  Interpolating spin-up bands 15-24
+    - time: 29.7935 s
+
+  bandgap set to 1.180 eV, applying scissor of 0.800 eV
+
+  Generating tetrahedron mesh vertices
+    - time: 24.9875 s
+
+  Initializing tetrahedron band structure
+    - time: 31.5610 s
+
+  Initializing momentum relaxation time factor calculator
+
+  Initializing wavefunction overlap calculator
+
+  Desymmetrizing k-point mesh
+    - Found initial mesh: 20.000 x 20.000 x 20.000
+    - Integer mesh: 20 x 20 x 20
+    - Using 48 symmetry operations
+
+  Desymmetrizing wavefunction coefficients
+    - time: 10.2361 s
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ DOS ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  DOS parameters:
+    - emin: -0.06 eV
+    - emax: 6.89 eV
+    - dos weight: 2
+    - n points: 696
+
+  Generating tetrahedral DOS:
+    - time: 91.9799 s
+
+  Intrinsic DOS Fermi level: 3.3843 eV
+
+  DOS contains 12.017 electrons
+
+  Calculated Fermi levels:
+
+    conc [cm-3]    temp [K]    E_fermi [eV]
+  -------------  ----------  --------------
+      -1.00e+21       300.0          4.4330
+      -7.88e+20       300.0          4.3784
+      -6.21e+20       300.0          4.3292
+      -4.89e+20       300.0          4.2848
+      -3.86e+20       300.0          4.2454
+      -3.04e+20       300.0          4.2107
+      -2.40e+20       300.0          4.1804
+      -1.89e+20       300.0          4.1539
+      -1.49e+20       300.0          4.1305
+      -1.17e+20       300.0          4.1096
+      -9.24e+19       300.0          4.0910
+      -7.28e+19       300.0          4.0741
+      -5.74e+19       300.0          4.0588
+      -4.52e+19       300.0          4.0449
+      -3.56e+19       300.0          4.0322
+      -2.81e+19       300.0          4.0207
+      -2.21e+19       300.0          4.0100
+      -1.74e+19       300.0          4.0002
+      -1.37e+19       300.0          3.9911
+      -1.08e+19       300.0          3.9826
+      -8.53e+18       300.0          3.9745
+      -6.72e+18       300.0          3.9668
+      -5.30e+18       300.0          3.9595
+      -4.18e+18       300.0          3.9523
+      -3.29e+18       300.0          3.9454
+      -2.59e+18       300.0          3.9387
+      -2.04e+18       300.0          3.9320
+      -1.61e+18       300.0          3.9255
+      -1.27e+18       300.0          3.9190
+      -1.00e+18       300.0          3.9127
+
+  Calculated Fermi-Dirac cut-offs:
+    - min: 3.958 eV
+    - max: 4.640 eV
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ SCATTERING ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Examining material properties to determine possible scattering 
+  mechanisms
+
+  Scattering mechanisms to be calculated: ADP, IMP, POP
+
+  Initializing deformation potential interpolator
+
+  Inverse screening length (b) and impurity concentration (N_i):
+
+    conc [cm-3]    temp [K]    b2 [a^-2]    N_i [cm-3]
+  -------------  ----------  -----------  ------------
+      -1.00e+21       300.0     4.07e-03      2.00e+21
+      -7.88e+20       300.0     3.56e-03      1.58e+21
+      -6.21e+20       300.0     3.11e-03      1.24e+21
+      -4.89e+20       300.0     2.74e-03      9.79e+20
+      -3.86e+20       300.0     2.44e-03      7.71e+20
+      -3.04e+20       300.0     2.20e-03      6.08e+20
+      -2.40e+20       300.0     1.98e-03      4.79e+20
+      -1.89e+20       300.0     1.78e-03      3.77e+20
+      -1.49e+20       300.0     1.58e-03      2.97e+20
+      -1.17e+20       300.0     1.39e-03      2.34e+20
+      -9.24e+19       300.0     1.22e-03      1.85e+20
+      -7.28e+19       300.0     1.06e-03      1.46e+20
+      -5.74e+19       300.0     9.22e-04      1.15e+20
+      -4.52e+19       300.0     7.99e-04      9.04e+19
+      -3.56e+19       300.0     6.90e-04      7.12e+19
+      -2.81e+19       300.0     5.94e-04      5.61e+19
+      -2.21e+19       300.0     5.08e-04      4.42e+19
+      -1.74e+19       300.0     4.32e-04      3.49e+19
+      -1.37e+19       300.0     3.65e-04      2.75e+19
+      -1.08e+19       300.0     3.06e-04      2.17e+19
+      -8.53e+18       300.0     2.54e-04      1.71e+19
+      -6.72e+18       300.0     2.10e-04      1.34e+19
+      -5.30e+18       300.0     1.72e-04      1.06e+19
+      -4.18e+18       300.0     1.39e-04      8.35e+18
+      -3.29e+18       300.0     1.13e-04      6.58e+18
+      -2.59e+18       300.0     9.08e-05      5.19e+18
+      -2.04e+18       300.0     7.27e-05      4.09e+18
+      -1.61e+18       300.0     5.81e-05      3.22e+18
+      -1.27e+18       300.0     4.63e-05      2.54e+18
+      -1.00e+18       300.0     3.68e-05      2.00e+18
+
+  Initializing POP scattering
+    - average N_po: 0.8091
+    - w_po: 31.6 2pi THz
+    - hbar.omega: 0.0208 eV
+
+  Forking 48 processes to calculate scattering
+    - time: 43.9576 s
+
+  Scattering information:
+    - # ir k-points: 29260
+
+  Calculating rates for spin-up band 1
+    - # k-points within Fermi-Dirac cut-offs: 0
+    - time: 202.9223 s
+
+  Calculating rates for spin-up band 2
+    - # k-points within Fermi-Dirac cut-offs: 0
+    - time: 20.3229 s
+
+  Calculating rates for spin-up band 3
+    - # k-points within Fermi-Dirac cut-offs: 0
+    - time: 4.3845 s
+
+  Calculating rates for spin-up band 4
+    - # k-points within Fermi-Dirac cut-offs: 0
+    - time: 4.4090 s
+
+  Calculating rates for spin-up band 5
+    - # k-points within Fermi-Dirac cut-offs: 0
+    - time: 4.2940 s
+
+  Calculating rates for spin-up band 6
+    - # k-points within Fermi-Dirac cut-offs: 0
+    - time: 4.3278 s
+
+  Calculating rates for spin-up band 7
+    - # k-points within Fermi-Dirac cut-offs: 120233
+    - time: 10772.0995 s
+
+  Calculating rates for spin-up band 8
+    - # k-points within Fermi-Dirac cut-offs: 62415
+    - time: 5957.4221 s
+
+  Calculating rates for spin-up band 9
+    - # k-points within Fermi-Dirac cut-offs: 13455
+    - time: 1630.3981 s
+
+  Calculating rates for spin-up band 10
+    - # k-points within Fermi-Dirac cut-offs: 0
+    - time: 4.2830 s
+
+  Interpolating missing scattering rates
+    - time: 11.3938 s
+
+  Filling scattering rates [s⁻¹] outside FD cutoffs with:
+
+    conc [cm-3]    temp [K]       ADP       IMP       POP
+  -------------  ----------  --------  --------  --------
+      -1.00e+21       300.0  5.74e+12  1.52e+13  1.06e+14
+      -7.88e+20       300.0  5.74e+12  1.31e+13  1.06e+14
+      -6.21e+20       300.0  5.74e+12  1.13e+13  1.06e+14
+      -4.89e+20       300.0  5.74e+12  9.71e+12  1.06e+14
+      -3.86e+20       300.0  5.74e+12  8.22e+12  1.06e+14
+      -3.04e+20       300.0  5.74e+12  6.91e+12  1.06e+14
+      -2.40e+20       300.0  5.74e+12  5.79e+12  1.07e+14
+      -1.89e+20       300.0  5.74e+12  4.87e+12  1.07e+14
+      -1.49e+20       300.0  5.74e+12  4.10e+12  1.07e+14
+      -1.17e+20       300.0  5.74e+12  3.47e+12  1.07e+14
+      -9.24e+19       300.0  5.74e+12  2.94e+12  1.07e+14
+      -7.28e+19       300.0  5.74e+12  2.49e+12  1.07e+14
+      -5.74e+19       300.0  5.74e+12  2.11e+12  1.07e+14
+      -4.52e+19       300.0  5.74e+12  1.78e+12  1.07e+14
+      -3.56e+19       300.0  5.74e+12  1.51e+12  1.07e+14
+      -2.81e+19       300.0  5.74e+12  1.28e+12  1.07e+14
+      -2.21e+19       300.0  5.74e+12  1.08e+12  1.07e+14
+      -1.74e+19       300.0  5.74e+12  9.12e+11  1.07e+14
+      -1.37e+19       300.0  5.74e+12  7.72e+11  1.07e+14
+      -1.08e+19       300.0  5.74e+12  6.54e+11  1.07e+14
+      -8.53e+18       300.0  5.74e+12  5.55e+11  1.07e+14
+      -6.72e+18       300.0  5.74e+12  4.71e+11  1.07e+14
+      -5.30e+18       300.0  5.74e+12  4.00e+11  1.07e+14
+      -4.18e+18       300.0  5.74e+12  3.39e+11  1.07e+14
+      -3.29e+18       300.0  5.74e+12  2.88e+11  1.07e+14
+      -2.59e+18       300.0  5.74e+12  2.44e+11  1.07e+14
+      -2.04e+18       300.0  5.74e+12  2.07e+11  1.07e+14
+      -1.61e+18       300.0  5.74e+12  1.75e+11  1.07e+14
+      -1.27e+18       300.0  5.74e+12  1.48e+11  1.07e+14
+      -1.00e+18       300.0  5.74e+12  1.25e+11  1.07e+14
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ TRANSPORT ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Calculating conductivity, Seebeck, and electronic thermal 
+  conductivity
+    - time: 651.6335 s
+
+  Calculating overall mobility
+    - time: 616.9203 s
+
+  Calculating individual scattering rate mobilities
+    - time: 1784.6850 s
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ RESULTS ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Average conductivity (σ), Seebeck (S) and mobility (μ) results:
+
+    conc [cm-3]    temp [K]    σ [S/m]    S [µV/K]    μ [cm2/Vs]
+  -------------  ----------  ---------  ----------  ------------
+      -1.00e+21       300.0   4.95e+05   -2.77e+01          30.9
+      -7.88e+20       300.0   4.06e+05   -2.95e+01          32.2
+      -6.21e+20       300.0   3.36e+05   -3.22e+01          33.7
+      -4.89e+20       300.0   2.76e+05   -3.75e+01          35.3
+      -3.86e+20       300.0   2.24e+05   -4.56e+01          36.2
+      -3.04e+20       300.0   1.77e+05   -5.49e+01          36.4
+      -2.40e+20       300.0   1.39e+05   -6.34e+01          36.1
+      -1.89e+20       300.0   1.09e+05   -7.02e+01          36.1
+      -1.49e+20       300.0   8.68e+04   -7.60e+01          36.4
+      -1.17e+20       300.0   6.99e+04   -8.15e+01          37.2
+      -9.24e+19       300.0   5.69e+04   -8.76e+01          38.5
+      -7.28e+19       300.0   4.66e+04   -9.47e+01          40.0
+      -5.74e+19       300.0   3.82e+04   -1.04e+02          41.6
+      -4.52e+19       300.0   3.13e+04   -1.15e+02          43.2
+      -3.56e+19       300.0   2.54e+04   -1.28e+02          44.6
+      -2.81e+19       300.0   2.05e+04   -1.42e+02          45.7
+      -2.21e+19       300.0   1.65e+04   -1.58e+02          46.5
+      -1.74e+19       300.0   1.32e+04   -1.75e+02          47.2
+      -1.37e+19       300.0   1.05e+04   -1.92e+02          47.7
+      -1.08e+19       300.0   8.36e+03   -2.10e+02          48.2
+      -8.53e+18       300.0   6.65e+03   -2.28e+02          48.6
+      -6.72e+18       300.0   5.28e+03   -2.47e+02          49.0
+      -5.30e+18       300.0   4.19e+03   -2.65e+02          49.4
+      -4.18e+18       300.0   3.33e+03   -2.84e+02          49.8
+      -3.29e+18       300.0   2.64e+03   -3.03e+02          50.1
+      -2.59e+18       300.0   2.10e+03   -3.23e+02          50.5
+      -2.04e+18       300.0   1.66e+03   -3.42e+02          50.8
+      -1.61e+18       300.0   1.32e+03   -3.62e+02          51.0
+      -1.27e+18       300.0   1.04e+03   -3.82e+02          51.3
+      -1.00e+18       300.0   8.25e+02   -4.02e+02          51.5
+
+  Mobility breakdown by scattering mechanism, in cm2/Vs:
+
+    conc [cm-3]    temp [K]       ADP       IMP       POP
+  -------------  ----------  --------  --------  --------
+      -1.00e+21       300.0  6.34e+02  2.49e+02  3.83e+01
+      -7.88e+20       300.0  7.56e+02  2.72e+02  3.94e+01
+      -6.21e+20       300.0  9.01e+02  3.03e+02  4.07e+01
+      -4.89e+20       300.0  1.07e+03  3.38e+02  4.19e+01
+      -3.86e+20       300.0  1.26e+03  3.71e+02  4.24e+01
+      -3.04e+20       300.0  1.44e+03  3.99e+02  4.21e+01
+      -2.40e+20       300.0  1.60e+03  4.26e+02  4.13e+01
+      -1.89e+20       300.0  1.75e+03  4.56e+02  4.08e+01
+      -1.49e+20       300.0  1.88e+03  4.90e+02  4.08e+01
+      -1.17e+20       300.0  2.05e+03  5.34e+02  4.14e+01
+      -9.24e+19       300.0  2.27e+03  5.87e+02  4.25e+01
+      -7.28e+19       300.0  2.54e+03  6.52e+02  4.39e+01
+      -5.74e+19       300.0  2.86e+03  7.29e+02  4.54e+01
+      -4.52e+19       300.0  3.20e+03  8.17e+02  4.69e+01
+      -3.56e+19       300.0  3.52e+03  9.18e+02  4.81e+01
+      -2.81e+19       300.0  3.81e+03  1.03e+03  4.91e+01
+      -2.21e+19       300.0  4.06e+03  1.16e+03  4.98e+01
+      -1.74e+19       300.0  4.27e+03  1.30e+03  5.03e+01
+      -1.37e+19       300.0  4.44e+03  1.46e+03  5.08e+01
+      -1.08e+19       300.0  4.57e+03  1.64e+03  5.12e+01
+      -8.53e+18       300.0  4.68e+03  1.85e+03  5.15e+01
+      -6.72e+18       300.0  4.76e+03  2.09e+03  5.19e+01
+      -5.30e+18       300.0  4.82e+03  2.37e+03  5.22e+01
+      -4.18e+18       300.0  4.87e+03  2.71e+03  5.25e+01
+      -3.29e+18       300.0  4.91e+03  3.10e+03  5.27e+01
+      -2.59e+18       300.0  4.94e+03  3.57e+03  5.29e+01
+      -2.04e+18       300.0  4.96e+03  4.13e+03  5.31e+01
+      -1.61e+18       300.0  4.98e+03  4.81e+03  5.33e+01
+      -1.27e+18       300.0  4.99e+03  5.65e+03  5.34e+01
+      -1.00e+18       300.0  5.01e+03  6.72e+03  5.35e+01
+
+  Results written to:
+  /rwthfs/rz/cluster/hpcwork/p0020454/APV/amset/SrAsN/04amset/300n/tr
+  ansport_109x109x109.txt
+  and
+  /rwthfs/rz/cluster/hpcwork/p0020454/APV/amset/SrAsN/04amset/300n/me
+  sh_109x109x109.h5
+
+  
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ END ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Timing and memory usage:
+    - interpolation time: 127.5099 s
+    - dos time: 112.4271 s
+    - scattering time: 18647.8753 s
+    - transport time: 3033.6170 s
+    - writing time: 3.1673 s
+    - total time: 22009.6960 s
+    - max memory: 30548.2 MB
+
+  amset exiting on 18 Aug 2023 at 17:49
+ess_result(sub_ctx.command.invoke(sub_ctx))
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/click/core.py", line 1404, in invoke
+      return ctx.invoke(self.callback, **ctx.params)
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/click/core.py", line 760, in invoke
+      return __callback(*args, **kwargs)
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/amset/tools/run.py", line 139, in run
+      runner.run()
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/amset/core/run.py", line 65, in run
+      mem_usage, (amset_data, usage_stats) = memory_usage(
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/memory_profiler.py", line 379, in memory_usage
+      returned = f(*args, **kw)
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/amset/core/run.py", line 124, in _run_wrapper
+      amset_data, timing = self._do_fd_tol(amset_data, directory, 
+  prefix, timing)
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/amset/core/run.py", line 138, in _do_fd_tol
+      filepath, writing_time = self._do_writing(amset_data, 
+  directory, prefix)
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/amset/core/run.py", line 307, in _do_writing
+      filename = amset_data.to_file(
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/amset/core/data.py", line 532, in to_file
+      write_mesh(mesh_data, filename=mesh_filename)
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/amset/io.py", line 52, in write_mesh
+      with h5py.File(filename, "w") as f:
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/h5py/_hl/files.py", line 533, in __init__
+      fid = make_fid(name, mode, userblock_size, fapl, fcpl, 
+  swmr=swmr)
+    File "/home/bn344623/miniconda3/lib/python3.10/site-
+  packages/h5py/_hl/files.py", line 232, in make_fid
+      fid = h5f.create(name, h5f.ACC_TRUNC, fapl=fapl, fcpl=fcpl)
+    File "h5py/_objects.pyx", line 54, in 
+  h5py._objects.with_phil.wrapper
+    File "h5py/_objects.pyx", line 55, in 
+  h5py._objects.with_phil.wrapper
+    File "h5py/h5f.pyx", line 126, in h5py.h5f.create
+  BlockingIOError: [Errno 11] Unable to create file (unable to lock 
+  file, errno = 11, error message = 'Resource temporarily 
+  unavailable')

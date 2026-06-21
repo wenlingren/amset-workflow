@@ -1,0 +1,31 @@
+# general settings
+scattering_type: auto
+doping: 1E21:1E18:30
+temperatures: [300]
+bandgap: 1.18
+
+# electronic_structure settings
+interpolation_factor: 50
+
+# materials properties
+deformation_potential: deformation.h5
+elastic_constant:
+  - [ 125.75329,    18.63524,    18.63524,      0.0000,     -0.0000,      0.0000 ]
+  - [  18.63524,   125.75329,    18.63524,     -0.0000,     -0.0000,      0.0000 ]
+  - [  18.63524,    18.63524,   125.75329,     -0.0000,     -0.0000,     -0.0000 ]
+  - [    0.0000,     -0.0000,     -0.0000,    36.73592,      0.0000,      0.0000 ]
+  - [   -0.0000,     -0.0000,     -0.0000,      0.0000,    36.73592,      0.0000 ]
+  - [    0.0000,      0.0000,     -0.0000,      0.0000,      0.0000,    36.73592 ]
+static_dielectric:
+  - [ 51.53,     0,     0]
+  - [    0,  51.53,     0]
+  - [    0,     0,  51.53]
+high_frequency_dielectric:
+  - [ 9.76,     0,     0]
+  - [    0,  9.76,     0]
+  - [    0,     0,  9.76]
+pop_frequency: 5.03
+# performance settings
+write_mesh: true
+file_format: txt
+

@@ -1,0 +1,8 @@
+SYSTEM = elastic
+ADDGRID = True
+EDIFF = 1E-8
+PREC = Accurate
+NSW = 1
+IBRION = 6
+ISIF = 3
+ENCUT =600

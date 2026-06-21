@@ -1,0 +1,9 @@
+SYSTEM = deformation
+ENCUT = 600
+NPAR = 8
+ADDGRID = True
+EDIFF = 1E-8
+PREC = Accurate
+NSW = 0
+ICORELEVEL = 1
+IBRION = -1

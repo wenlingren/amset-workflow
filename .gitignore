@@ -1,0 +1,26 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local editor and runtime files
+*.swp
+*.swo
+.DS_Store
+.amset_runtime_cache/
+
+# VASP files that are very large, generated, or license-restricted
+WAVECAR
+CHG
+CHGCAR
+AECCAR*
+LOCPOT
+PARCHG
+PROCAR
+EIGENVAL
+POTCAR
+vaspout.h5
+
+# Scheduler/log clutter
+slurm-*.out
+*.err
